@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Roboto:ital@0;1&display=swap');
+
+body {
+    /* font-family: tahoma, sans-serif; */
+    /* font-family: "roboto", sans-serif;
+    font-size: 15px;
+    line-height: 1.6em;
+    font-weight: 600; */
+    /* text-decoration: ; */
+    /* font-style: italic; */
+    /* letter-spacing: 1px;    
+    word-spacing: 0px; */
+    font: normal 15px "roboto", sans-serif ; 
+}
+
+/* .hobbi li {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    color: rgb(43, 20, 47);
+} */
+
+.info p {
+    font-family: 'Franklin Gothic Medium';
+    text-decoration-line: underline ;
+    color: rgb(0, 0, 0);
+}

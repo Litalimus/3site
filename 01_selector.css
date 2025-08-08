@@ -1,0 +1,166 @@
+* {
+    margin-top: -5px;
+}
+
+/* .g {
+    box-sizing: border-box;
+} */
+
+
+body {
+        background-color: blanchedalmond;
+        background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+    }
+
+header {
+    background-color: rgb(221, 211, 196);
+    background: linear-gradient(90deg, #a298cf 0%, #415a93 100%);
+    padding-top: 30px;
+    padding-left: 800px;
+    border: 1px solid black;
+    margin-bottom: 14px;
+    border-radius: 6px;
+    margin-left: -8px;
+    margin-right: -9px;
+    display: flex;
+    
+}
+
+h1 {
+    padding: 10px;
+}
+
+h2 {
+    color: rgb(0, 0, 0);
+}
+
+.card {
+    font-size: 16px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(196, 181, 160);
+    background: linear-gradient(90deg, #3F2B96 0%, #A8C0FF 100%);
+    /* margin-top: 600px; */
+    margin-bottom: 15px;
+    padding-top: 10px;
+    /* border: 1px solid black; */
+    border-radius: 6px;
+    padding-left: 10px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.299);
+    
+}
+
+
+
+button {
+    background-color: rgb(179, 175, 219);
+    width: 40px;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    
+}
+
+footer {
+    padding-top: 10px;
+    background-color: rgb(221, 211, 196);
+    background: linear-gradient(90deg, #a298cf 0%, #415a93 100%);
+    border: 1px solid black;
+    border-radius: 6px;
+    margin-left: -8px;
+    margin-right: -10px;
+    margin-bottom: -8px;
+    padding-left: 5px;
+    
+}
+
+.container {
+    width: 1000px;
+    margin: auto;
+}
+
+.card-img, .card-img2 {
+    font-size: 16px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(196, 181, 160);
+    background: linear-gradient(90deg, #3F2B96 0%, #A8C0FF 100%);
+    margin-bottom: 15px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    padding-left: 10px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.299);
+    padding-bottom: 1px;
+    width: 310px;
+    padding-top: 20px;
+   /* float: left; */
+    box-sizing: content-box;
+    
+
+}
+
+.img {
+    border-radius: 20px;
+    height: px;
+    width: px;
+    object-fit: cover;
+    max-width: 100%;
+    max-width: cover;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.219);
+    
+}
+
+.frame {
+    border-radius: 20px;
+    height: 380px;
+    color: black;
+    
+}
+
+.container2 {
+    display: flex;          /* Делаем контейнер flex */
+    gap: 20px;              /* Отступ между карточками */
+    flex-wrap: wrap         /* Перенос на новую строку при нехватке места */
+}
+
+.card-img {
+    width: 300px;           /* Фиксированная ширина карточки */
+    padding: 10px;          /* Отступы внутри карточки */
+    text-align: center;
+    padding-top: 20px;
+    
+}
+
+.img {
+    max-width: 100%;        /* Чтобы изображение не выходило за границы */
+    height: auto;           /* Сохранение пропорций */
+}
+
+.text-img {
+    padding-top: 10px;
+}
+
+.card-img5 {
+    position: relative ;
+    top: 535px;
+}
+
+.card-img4 {
+    position: relative;
+    left: 170px;
+}
+
+.card-img3 {
+    position: relative;
+    left: 170px;
+}
+
+.info {
+    padding-bottom: 10px;
+    position: relative;
+    bottom: 30px;
+}
+
+.footext {
+padding-left: 15px;
+}
